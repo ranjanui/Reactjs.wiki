@@ -1,4 +1,4 @@
-# ReaactJS
+# ReactJS
 * Developed by Facebook
 * Handling View Layer for web app and mobile application
 * Javascript Library used to create reusable component
@@ -20,3 +20,28 @@
 * Only cover view layer so need to choose other technologies to get a complete tooling set.
 * Using inline templating and JSX. This can seem awkward to some developers.
 
+### Installation
+* there are two ways to install react
+1. using create-react-app
+```
+npm i -g create-react-app
+create-react-app my-app
+cd my-app
+npm start
+npm run build //for production ready
+```
+
+2. using custom installation
+* A mordern build pipeline consists of -
+  i. yarn / npm - package manager
+  ii. webpack / browserify - bundler
+  iii. compiler - babel
+```
+//using yarn
+yarn init
+yarn add react react-dom
+
+//using npm
+npm init
+npm install react react-dom
+```
