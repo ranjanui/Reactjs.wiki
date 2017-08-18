@@ -1,7 +1,13 @@
 # ReactJS
+
+#### What is?
+* React is a declarative, efficient, and flexible JavaScript library for building user interfaces.
+
 * Developed by Facebook
 * Handling View Layer for web app and mobile application
 * Javascript Library used to create reusable component
+* The render method returns a description of what you want to render, and then React takes that description and renders it to the screen.
+*  In particular, render returns a React element, which is a lightweight description of what to render. Most React developers use a special syntax called JSX which makes it easier to write these structures. The <div /> syntax is transformed at build time to React.createElement('div').
 
 
 ### React Features
